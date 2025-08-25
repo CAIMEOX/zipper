@@ -1,0 +1,39 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "CAIMEOX/zipper"
+
+// Values
+
+// Errors
+
+// Types and methods
+pub(all) enum MList[T] {
+  Nil
+  Cons(T, MList[T])
+}
+fn[T] MList::from_array(Array[T]) -> Self[T]
+impl[T : Eq] Eq for MList[T]
+impl[T : Show] Show for MList[T]
+
+pub(all) struct Zipper[T] {
+  left : MList[T]
+  focus : T
+  right : MList[T]
+}
+fn[T] Zipper::current(Self[T]) -> T
+fn[T] Zipper::delete(Self[T]) -> Self[T]?
+fn[T] Zipper::from_list(MList[T]) -> Self[T]?
+fn[T] Zipper::insert_left(Self[T], T) -> Self[T]
+fn[T] Zipper::insert_right(Self[T], T) -> Self[T]
+fn[T] Zipper::move_left(Self[T]) -> Self[T]?
+fn[T] Zipper::move_right(Self[T]) -> Self[T]?
+fn[T] Zipper::move_to_end(Self[T]) -> Self[T]
+fn[T] Zipper::move_to_start(Self[T]) -> Self[T]
+fn[T] Zipper::to_list(Self[T]) -> MList[T]
+fn[T] Zipper::update(Self[T], T) -> Self[T]
+impl[T : Eq] Eq for Zipper[T]
+impl[T : Show] Show for Zipper[T]
+
+// Type aliases
+
+// Traits
+

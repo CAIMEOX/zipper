@@ -1,0 +1,10 @@
+{
+  "name": "CAIMEOX/zipper",
+  "version": "0.1.0",
+  "readme": "README.md",
+  "repository": "",
+  "license": "Apache-2.0",
+  "keywords": ["zipper", "data-structure"],
+  "description": "The zipper data structure",
+  "source": "src"
+}
